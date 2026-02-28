@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: CombatGC
+## Notes: Disables automatic Garbage Collection while in combat to prevent stutter.
+## Author: Gemini
+CombatGC.lua
